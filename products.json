@@ -1,1 +1,12 @@
-{"products": []}
+{
+  "products": [
+    {
+      "stock": "В наличност",
+      "brand": "ALPIN",
+      "model": "HYPER MAX",
+      "btu": "12000",
+      "price": 1000,
+      "image": "/images/alpin-hyper-max.006.jpeg"
+    }
+  ]
+}
