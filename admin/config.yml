@@ -50,11 +50,20 @@ collections:
         value_type: float
         min: 0
         required: false
-      - label: Снимка
+      - label: Основна снимка
         name: image
         widget: image
         required: false
         choose_url: false
+      - label: Допълнителни снимки (галерия)
+        name: gallery
+        widget: list
+        required: false
+        field:
+          label: Снимка
+          name: photo
+          widget: image
+          choose_url: false
       - label: Енергиен клас
         name: energy
         widget: string
