@@ -6,6 +6,10 @@
       "energy": "SEER 8.5 A+++, SCOP 5.1 A+++",
       "price": 1099,
       "model": "HYPER MAX",
+      "gallery": [
+        "/images/10.png",
+        "/images/11.png"
+      ],
       "stock": "В наличност",
       "image": "/images/alpin-hyper-max.006.jpeg",
       "warranty": "36 МЕСЕЦА ",
