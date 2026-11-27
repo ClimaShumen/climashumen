@@ -1,0 +1,37 @@
+backend:
+  name: github
+  repo: ClimaShumen/climashumen
+  branch: main
+  site_domain: climashumen.netlify.app
+
+media_folder: images
+public_folder: /images
+site_url: https://climashumen.netlify.app
+locale: bg
+
+collections:
+  - name: catalog
+    label: Каталог климатици
+    editor:
+      preview: false
+    files:
+      - name: products
+        label: Управление на климатици
+        file: products.json
+        fields:
+          - label: Климатици
+            name: products
+            widget: list
+            required: false
+            summary: '{{fields.brand}} {{fields.model}} — {{fields.price}} €'
+            fields:
+              - {label: Марка, name: brand, widget: string}
+              - {label: Модел, name: model, widget: string}
+              - {label: Мощност BTU, name: btu, widget: select, options: ['9000', '12000', '18000', '24000']}
+              - {label: Цена в евро, name: price, widget: number, value_type: float, min: 0}
+              - {label: Стара цена, name: oldprice, widget: number, value_type: float, required: false}
+              - {label: Снимка, name: image, widget: image, required: false}
+              - {label: Енергиен клас, name: energy, widget: string, required: false}
+              - {label: Гаранция, name: warranty, widget: string, required: false}
+              - {label: Наличност, name: stock, widget: select, options: ['В наличност', 'По заявка', 'Изчерпан'], default: 'По заявка'}
+              - {label: Описание и характеристики, name: description, widget: text, required: false}
