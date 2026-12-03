@@ -1,4 +1,4 @@
-/* Public V6 test catalog. No privileged key, no access to private workspace. */
+/* Public V6 catalog. No privileged key, no access to private workspace. */
 'use strict';
 const v6Base=window.CLIMA.url.replace(/\/$/,'')+'/rest/v1/';
 async function v6Fetch(path,options={}){
@@ -28,5 +28,5 @@ function v6Script(src){return new Promise((resolve,reject)=>{const s=document.cr
     window.V6_SETTINGS.gallery=Array.isArray(V6_SETTINGS.gallery)?V6_SETTINGS.gallery.filter(g=>g&&safeImage(g.src)).map(g=>({src:safeImage(g.src),title:String(g.title||'')})):[];
     window.V6_METRICS=Object.fromEntries((Array.isArray(metrics)?metrics:[]).filter(r=>r&&r.id).map(r=>[String(r.id),Number(r.views)||0]));
     await v6Script('/assets/site.js');await v6Script('/assets/legal.js');
-  }catch(e){console.error('V6 catalog unavailable:',e.message);document.getElementById('app').innerHTML='<section class="detail"><h1>Тестовият каталог временно не е достъпен</h1><p>Провери дали SQL настройката за V6 е изпълнена. Реалният сайт V5.3 не е променен.</p><button onclick="location.reload()">Опитай отново</button><p><a href="tel:+359884849994">0884 84 99 94</a></p></section>';}
+  }catch(e){console.error('V6 catalog unavailable:',e.message);document.getElementById('app').innerHTML='<section class="detail"><h1>Каталогът временно не е достъпен</h1><p>Моля, опитайте отново или се свържете с нас.</p><button onclick="location.reload()">Опитай отново</button><p><a href="tel:+359884849994">0884 84 99 94</a></p></section>';}
 })();
